@@ -1,0 +1,17 @@
+React Project
+│
+├── public/        → Static files
+├── src/           → Your React code ⭐
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── node_modules/  → Installed packages and modules come here which react is depend on.
+│
+├── index.html     → HTML entry point
+├── package.json   → It contains Meta data Dependencies + scripts
+├── package-lock.json → It is automatically generated and updated when install or modify Exact dependency versions, it locks the version of all packages and their dependencies
+├── vite.config.js → Vite configuration
+├── eslint.config.js → Code quality rules
+└── .gitignore     → Files Git ignores

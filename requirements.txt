@@ -1,0 +1,37 @@
+Create React Library : "npm create vite@latest"
+Install all the packages : "npm i"
+Install React Icon : "npm i react-icons"
+Install React Router Dom : "npm i react-router-dom"
+Install Redux Toolkit : "npm install @reduxjs/toolkit"
+Install React Redux : "npm install react-redux"
+Install Tailwind Css : "npm install tailwindcss @tailwindcss/vite"
+Install Apprite : "npm install appwrite"
+Install Tiny MCE : "npm install @tinymce/tinymce-react"
+Install HTML React Parser : "npm install html-react-parser"
+Install React Hook Form : "npm install react-hook-form"
+Install Zustand : "npm install zustand"
+Install Editor for React : "npm i react-quill"
+Install Tan Stack Query : "npm i @tanstack/react-query"
+Install Tan Stack Query Dev tools : "npm i @tanstack/react-query-devtools"
+Install Vitest : "npm i -D vitest"
+Install Vitest for UI : "npm i -D @testing-library/user-event"
+Install Storybook : "npm create storybook@latest"
+Install Style Dictionary : "npm i style-dictionary style-dictionary-utils"
+Install CLSX : "npm i clsx"
+Install CVA : "npm i class-variance-authority"
+
+
+Install Typescript Globally : npm install -g typescript
+Install Typescript Projectwise : npm install -D typescript
+
+Use Typescript Globally : tsc
+Use Typescript Projectwise initialize : npx tsc --init
+
+Compile Typescript Globally : tsc
+Compile Typescript Projectwise : npx tsc
+
+
+Install Typescript to not use npm : npm i -g ts-node
+
+
+
